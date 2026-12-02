@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Tasks Board Stack",
+  "version": "0.1",
+  "description": "Google Tasks のボードで、リストを別のリストの下にも置けるようにする",
+  "content_scripts": [
+    {
+      "matches": ["https://tasks.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
